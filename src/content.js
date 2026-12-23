@@ -161,7 +161,7 @@ export const PLACES = [
       {
         links: [
           { label: 'LinkedIn', href: 'https://www.linkedin.com/in/jean-claude-dinong-45b046202/' },
-          { label: 'GitHub', href: 'https://github.com/jcdinong' },
+          { label: 'GitHub', href: 'https://github.com/jaydinong' },
         ],
       },
     ],
